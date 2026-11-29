@@ -2,7 +2,7 @@
 
 > Assam Through Time: an interactive year-by-year map of Assam's kingdoms and history, from 350 CE to today.
 
-**[Live site](https://axomrank.github.io/assam-history-map/)** · [Part of AxomRank](https://github.com/axomrank)
+**[Live site](https://axomrank.com/assam-history-map/)** · [Part of AxomRank](https://github.com/axomrank)
 
 ## At a glance
 
